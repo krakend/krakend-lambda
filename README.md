@@ -1,6 +1,6 @@
 # krakend-lambda
 
-consume lambda functions through a KrakenD API Gateway
+Consume AWS Lambda functions through KrakenD. See the [documentation](https://www.krakend.io/docs/backends/lambda/).
 
 ## Local test
 
